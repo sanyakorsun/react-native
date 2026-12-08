@@ -54,7 +54,7 @@ export default function Index() {
         </View>
 
         <Text style={{ marginTop: 16, fontSize: 12, color: "#9ca3af" }}>
-          Домашнє завдання №1
+          сторінка my-profile
         </Text>
       </View>
     </View>
