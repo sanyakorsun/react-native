@@ -4,7 +4,6 @@
 
 ## Скріншоти
 
-Додати файли в папку `screenshots/`:
-
 ![Список збірок](screenshots/builds.jpg)
-![Додаток Preview](screenshots/app.png)
+![Додаток](screenshots/app1.jpg)
+![Додаток після оновлення](screenshots/app2.jpg)

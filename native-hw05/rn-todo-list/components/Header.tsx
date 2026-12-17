@@ -16,7 +16,7 @@ export default function Header({ totalCount, completedCount }: HeaderProps) {
     <View style={styles.header}>
       <View style={styles.titleGroup}>
         <Text style={styles.icon}>📝</Text>
-        <Text style={styles.title}>Мій Список Завдань</Text>
+        <Text style={styles.title}>Мій Список Завдань Після OTA оновлення</Text>
       </View>
       <Text style={styles.subtitle}>
         {totalCount > 0
