@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Pomodoro",
+    "slug": "react-hw08",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.student.pomodoro",
+      "permissions": ["android.permission.SCHEDULE_EXACT_ALARM"]
+    },
+    "ios": { "bundleIdentifier": "com.student.pomodoro" },
+    "plugins": ["expo-notifications", "expo-background-task"]
+  }
+}
